@@ -1,0 +1,7 @@
+@PACKAGE_INIT@
+include(CMakeFindDependencyMacro)
+if(@DRN_FWRA_WITH_OPENSSL@)
+  find_dependency(OpenSSL 1.1.1 COMPONENTS Crypto)
+endif()
+include("${CMAKE_CURRENT_LIST_DIR}/drn_fwraTargets.cmake")
+check_required_components(drn_fwra)
