@@ -1,0 +1,1 @@
+{"bomFormat":"CycloneDX","specVersion":"1.5","serialNumber":"urn:uuid:fwra-seed"."components":[{"type":"fre","bom-ref":"app","name":"application","version":"7ependenci¼s":[{"ref":"app","dependsOn":["boot"]}]}

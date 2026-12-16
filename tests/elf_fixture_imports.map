@@ -1,0 +1,4 @@
+DRN_FWRA_IMPORT_1.0 {
+  global: drn_fwra_fixture_imported_api;
+  local: *;
+};
